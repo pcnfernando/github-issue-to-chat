@@ -1,0 +1,7 @@
+[package]
+org = "chiran"
+name = "github_chat_notifier"
+version = "0.1.0"
+
+[build-options]
+observabilityIncluded = true
